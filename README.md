@@ -8,6 +8,8 @@
 
 ## English
 
+<img width="2048" height="2048" alt="icon" src="https://github.com/user-attachments/assets/d36e9b27-bf95-42f4-9651-bce07be072b4" />
+
 A fast, zero-extra-dependency **Stereo Width (M/S + Mono Bass)** and **Convolution Reverb** custom node for ComfyUI featuring a **DAW-style Keyframe Mix Automation Curve**, **waveform background**, **zoomable timeline**, **seek bar**, real-time **vectorscope**, **phase correlation meter**, presets, and interactive **Web Audio API A/B auditioning**.
 
 <!-- Uncomment and replace with your own screenshot --> <!-- ![Audio Space & Width UI](assets/screenshot.png) -->
@@ -145,6 +147,8 @@ MIT License
 <a id="日本語"></a>
 
 ## 日本語
+
+<img width="2048" height="2048" alt="icon" src="https://github.com/user-attachments/assets/438db83b-fe1e-4746-8478-a9a83515b782" />
 
 ComfyUI 用の高速・外部ライブラリ依存ゼロの **M/S ステレオワイドナー（Mono Bass 対応）** & **畳み込みリバーブ** カスタムノードです。**DAW 風のキーフレーム Mix オートメーションカーブ**、**背景波形表示**、**横軸ズーム／スクロール対応タイムライン**、**シークバー**、リアルタイム **ベクトルスコープ**、**相関メーター**、プリセット、Web Audio API による **リアルタイム A/B 試聴** を備えています。
 
